@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "data_kind": "synthetic",
+  "dataset_id": "github-test-001",
+  "generated_at": "2026-12-10T13:00:00Z",
+  "message": "GitHub Raw connection test"
+}
